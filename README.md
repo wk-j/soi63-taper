@@ -12,7 +12,16 @@ The name comes from Sukhumvit Soi 63, the street better known as Ekkamai.
 | **Soi 63 Taper** | OpenEkkamai's own weight, lighter than the Latin |
 | **Soi 63 Taper Even** | Thickened to sit level with the Latin, at the same widths |
 
-Regular only.
+Regular only. Both include the Nerd Font icons, box drawing and Powerline separators, one cell wide and untapered.
+
+## Install
+
+```sh
+brew install --cask wk-j/tap/font-soi63-taper
+```
+
+This installs both families. Or download `Soi63Taper.zip` from the
+[latest release](https://github.com/wk-j/soi63-taper/releases/latest).
 
 ## Thai is not monospaced
 
