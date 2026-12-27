@@ -1,18 +1,20 @@
 # Soi 63 Taper
 
-![Soi 63 Taper preview: monospaced Latin with natural-width Thai, in both families](docs/preview.png)
+![Soi 63 Taper preview: monospaced Latin with natural-width Thai, in all four families](docs/preview.png)
 
 A coding font with monospaced Latin and natural-width Thai, both with stems that narrow toward their free ends.
 Latin is Share Tech Mono (via the Nerd Fonts patch, "Shure Tech Mono Nerd Font Mono"), as in
 [420 Taper](https://github.com/wk-j/420-taper). Thai is [OpenEkkamai](https://github.com/worachetdee/OpenEkkamai).
 The name comes from Sukhumvit Soi 63, the street better known as Ekkamai.
 
-| Family | Thai strokes |
-|---|---|
-| **Soi 63 Taper** | OpenEkkamai's own weight, lighter than the Latin |
-| **Soi 63 Taper Even** | Thickened to sit level with the Latin, at the same widths |
+| Family | Thai | Thai strokes |
+|---|---|---|
+| **Soi 63 Taper** | Loopless | OpenEkkamai's own weight, lighter than the Latin |
+| **Soi 63 Taper Even** | Loopless | Thickened to sit level with the Latin, at the same widths |
+| **Soi 63 Taper Looped** | Looped | OpenEkkamai Looped's own weight, lighter than the Latin |
+| **Soi 63 Taper Looped Even** | Looped | Thickened as far as the loops stay open, a little lighter than the Latin |
 
-Regular only. Both include the Nerd Font icons, box drawing and Powerline separators, one cell wide and untapered.
+Regular only. All include the Nerd Font icons, box drawing and Powerline separators, one cell wide and untapered.
 
 ## Install
 
@@ -20,7 +22,7 @@ Regular only. Both include the Nerd Font icons, box drawing and Powerline separa
 brew install --cask wk-j/tap/font-soi63-taper
 ```
 
-This installs both families. Or download `Soi63Taper.zip` from the
+This installs all four families. Or download `Soi63Taper.zip` from the
 [latest release](https://github.com/wk-j/soi63-taper/releases/latest).
 
 ## Thai is not monospaced
@@ -36,10 +38,12 @@ Needs [uv](https://docs.astral.sh/uv/) (installs Python 3.11+, fontTools and ski
 ```sh
 uv run build.py soi63-taper.toml
 uv run build.py soi63-taper-even.toml
+uv run build.py soi63-taper-looped.toml
+uv run build.py soi63-taper-looped-even.toml
 ```
 
-Output: `dist/Soi63Taper/Soi63Taper-Regular.ttf` and `dist/Soi63TaperEven/Soi63TaperEven-Regular.ttf`.
-Install by copying them into `~/Library/Fonts`, then pick **Soi 63 Taper** or **Soi 63 Taper Even** in your editor.
+Output: one folder per family in `dist/`, such as `dist/Soi63Taper/Soi63Taper-Regular.ttf`.
+Install by copying the `.ttf` files into `~/Library/Fonts`, then pick a family in your editor.
 
 Tune the look in the `.toml` files: `taper` for Latin, `merge.taper` for Thai (`amount` 0.35 subtle, 0.5 default,
 0.65 near-pointed), and `merge.stem.target` for the Thai stroke width.

@@ -22,6 +22,8 @@ jobs:
         run: |
           uv run build.py soi63-taper.toml
           uv run build.py soi63-taper-even.toml
+          uv run build.py soi63-taper-looped.toml
+          uv run build.py soi63-taper-looped-even.toml
 
       - name: Package
         run: |

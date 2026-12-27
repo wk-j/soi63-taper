@@ -427,6 +427,8 @@ def merge_script(font: TTFont, config: dict, style: str) -> TTFont:
 
     options = subset.Options()
     options.layout_features = list(MERGE_FEATURES)
+    if not config.get("fit", True):  # glyphs at their own widths keep their own kerning
+        options.layout_features.append("kern")
     options.glyph_names = True
     options.hinting = False  # the instructions call the donor's fpgm, which the merged font does not have
     options.notdef_outline = True

@@ -1,0 +1,39 @@
+# Soi 63 Taper Looped: monospaced tapered Latin with OpenEkkamai Looped Thai at its own widths and weight.
+# Both sources are SIL OFL 1.1. Reserved Font Names: 'Share' and "OpenEkkamai"; the family name
+# must contain neither.
+
+family = "Soi 63 Taper Looped"
+# Share Tech Mono plus Nerd Font icons, from https://github.com/ryanoasis/nerd-fonts/releases (ShareTechMono.zip).
+source = "sources/ShureTechMonoNerdFontMono-Regular.ttf"
+
+# Line box in font units, with room for a tone mark over an upper vowel and for a below vowel.
+ascent = 1120
+descent = 330
+
+[styles]
+"Regular" = {}
+
+[taper]
+# Letters, digits and punctuation; icons, box drawing and Powerline separators stay square.
+unicodes = ["0021-007E", "00A1-00FF", "0100-024F", "2010-205E"]
+# Share of a stem end's width taken off (0.35 subtle, 0.65 close to pointed).
+amount = 0.5
+# Font units over which a stem's sides curve in toward its end.
+length = 200
+
+[merge]
+# From https://github.com/worachetdee/OpenEkkamai (fonts/).
+source = "sources/OpenEkkamaiLooped-Regular.ttf"
+unicodes = ["0E01-0E3A", "0E3F-0E5B", "25CC"]
+# Thai keeps its own widths instead of one cell per character.
+fit = false
+
+[merge.styles]
+"Regular" = {}
+
+[merge.taper]
+# Consonants, spacing vowels and digits. Marks above and below stay as drawn: they are too short to taper.
+unicodes = ["0E01-0E30", "0E32-0E33", "0E40-0E46", "0E50-0E59"]
+amount = 0.5
+length = 200
+max_end = 180
