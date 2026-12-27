@@ -71,3 +71,19 @@ Modifications for Soi 63 Taper are released under the same license.
 - The family name must not contain "Share" or "OpenEkkamai" (Reserved Font Names).
 - Keep `OFL.txt` and the copyright notices with any copy of the fonts.
 - The fonts may be bundled with software, but not sold on their own.
+
+### Icons
+
+The Nerd Font icons come from several projects and keep their own terms, listed in the
+[Nerd Fonts license audit](https://github.com/ryanoasis/nerd-fonts/blob/master/license-audit.md):
+
+| Icons | License |
+|---|---|
+| Codicons, Font Awesome | CC BY 4.0 |
+| Devicons, Font Awesome Extension, IEC Power Symbols, Octicons, Powerline Extra Symbols, Seti-UI | MIT |
+| Material Design Icons | Apache 2.0 |
+| Pomicons, Weather Icons | SIL OFL 1.1 |
+| Powerline Symbols | Free license |
+| [Font Logos](https://github.com/lukas-w/font-logos) | The Unlicense (public domain) |
+
+Brand logos are trademarks of their owners. Use them only to refer to the company or product they stand for.
